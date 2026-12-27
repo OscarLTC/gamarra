@@ -25,7 +25,7 @@ if (process.argv.includes('--push')) {
   git('init', '-q', '-b', 'main')
   git('add', '-A')
   // GitHub's anonymous email: yours does not end up in the public repository.
-  git('-c', `user.name=${login}`, '-c', `user.email=${id}@users.noreply.github.com`, '-c', 'core.autocrlf=false', 'commit', '-q', '-m', 'Update the map\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')
+  git('-c', `user.name=${login}`, '-c', `user.email=${id}@users.noreply.github.com`, '-c', 'core.autocrlf=false', 'commit', '-q', '--allow-empty', '-m', 'Update the map\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')
   git('push', '-q', '-f', `https://github.com/${login}/gamarra.git`, 'main:gh-pages')
   console.log(`Subido. En un par de minutos se verá en https://${login.toLowerCase()}.github.io/gamarra/`)
 }

@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://oscarltc.github.io/gamarra/"><img src="https://img.shields.io/badge/live-oscarltc.github.io%2Fgamarra-ffc98a" alt="Live site"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-ffc98a" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/React-19-61dafb" alt="React 19">
   <img src="https://img.shields.io/badge/Three.js-0.188-f2f1ee" alt="Three.js 0.188">
   <img src="https://img.shields.io/badge/Vite-8-646cff" alt="Vite 8">
@@ -65,3 +66,7 @@ More detail in the [maintenance guide](docs/guia.md) (in Spanish).
 - **Logos:** they belong to each brand and are used only to identify its store.
 
 This is an independent project, not affiliated with the stores or galleries. To correct or remove an entry, [open an issue](https://github.com/OscarLTC/gamarra/issues).
+
+## License
+
+The code is under the [MIT license](LICENSE). It does not cover the map data, store data, photos or logos, which keep the terms of their sources listed above.

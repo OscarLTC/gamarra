@@ -1,0 +1,9 @@
+node_modules
+dist
+site
+data/key.txt
+data/*.before*
+data/*.tmp
+__pycache__
+*.log
+.DS_Store
